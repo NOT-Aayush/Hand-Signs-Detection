@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+X_train.npy
+y_train.npy
+
+*.npy
+*.npz
+*.h5
+*.keras
+*.pt
+*.pth
