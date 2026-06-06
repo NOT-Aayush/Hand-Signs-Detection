@@ -7,7 +7,3 @@ y_train.npy
 
 *.npy
 *.npz
-*.h5
-*.keras
-*.pt
-*.pth
